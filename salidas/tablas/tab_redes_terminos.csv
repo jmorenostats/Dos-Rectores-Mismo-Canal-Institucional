@@ -1,0 +1,12 @@
+"Descriptor","Peña","Múnera"
+"Nodos",96,121
+"Aristas",300,300
+"Transitividad",0.257645259938838,0.184409340659341
+"Distancia media (saltos, CG)",2.61885964912281,3.02375778646965
+"Asortatividad de grado",-0.199180422272006,-0.226203742139133
+"Comunidades (CG)",6,7
+"Modularidad",0.418132994262429,0.526645499495434
+"Estabilidad de Louvain (NMI)",0.849402381485166,0.874415893220852
+"Modularidad nula (recableado)",0.375736340222971,0.479635698880936
+"Modularidad: z frente al nulo",3.50446405753499,3.73274587554666
+"Transitividad nula (recableado)",0.186529051987768,0.122143593266919

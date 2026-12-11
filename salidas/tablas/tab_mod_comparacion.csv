@@ -1,0 +1,5 @@
+"Modelo","Parámetros","Log-verosimilitud","Criterio penalizado (ICL/BIC)"
+"Erdős–Rényi bipartito",1,-7214.40925689888,-7219.21715963892
+"SBM bipartito (5 x 6 bloques)",39,-6598.05349081531,-6764.17134266002
+"Beta-model bipartito (efectos de nodo)",274,-6380.20217299824,-7697.5675237698
+"Beta-model + rector x bloque de términos",279,-6318.25207852545,-7659.65694299722

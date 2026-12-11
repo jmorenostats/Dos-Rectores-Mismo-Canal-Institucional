@@ -1,0 +1,8 @@
+"Estadístico","Observado","Parámetros estimados","Con incertidumbre"
+"Densidad",0.1864,"0,186 (1,000)","0,189 (0,564)"
+"DE del grado (comunicados)",14.8956369450923,"13,371 (0,022)","13,402 (0,092)"
+"DE del grado (términos)",8.30145594786067,"8,004 (0,184)","8,043 (0,440)"
+"Grado máximo (términos)",60,"60,382 (1,000)","59,247 (0,942)"
+"Agrupamiento bipartito (CC4)",0.284183526049645,"0,264 (0,002)","0,266 (0,014)"
+"Separación por rector (Jaccard)",0.00937601373740413,"0,003 (0,002)","0,002 (0,002)"
+"Modularidad (Louvain)",0.233198266581526,"0,186 (< 0,001)","0,184 (< 0,001)"

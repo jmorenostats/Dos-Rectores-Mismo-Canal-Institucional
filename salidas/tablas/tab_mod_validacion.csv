@@ -1,0 +1,7 @@
+"Medida","Valor"
+"Bloques (paquete sbm)","4 x 5"
+"Bloques (implementación propia)","5 x 6"
+"ICL (paquete sbm)","-6795,5"
+"ICL (implementación propia)","-6764,2"
+"NMI entre las particiones de comunicados","0,730"
+"NMI entre las particiones de términos","0,443"

@@ -1,0 +1,5 @@
+"Medida","Valor"
+"Términos comunes a las dos selecciones (de 200)",152
+"Jaccard entre las dos selecciones",0.612903225806452
+"% de términos más usados por Múnera: selección por TF-IDF medio",48
+"% de términos más usados por Múnera: selección balanceada",42.5
